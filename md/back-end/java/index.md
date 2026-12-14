@@ -7,7 +7,7 @@ Java 技术栈文档域：从语言基础、JVM 原理到 Spring 工程实践。
 | 章节 | 内容 |
 |------|------|
 | [Java从基础到进阶](./01.Java从基础到进阶/001.概述.md) | 面向对象、集合、IO/NIO/AIO、并发、新特性五大知识域（基础 7 篇 + 集合 9 篇 + IO 10 篇 + 并发 19 篇 + 新特性 6 篇） |
-| [JVM](./02.JVM/001.概述.md) | 走进 Java、内存区域与 OOM、GC 与调优（规划含类加载） |
+| [JVM](./02.JVM/001.概述.md) | 走进Java、字节码、类加载、运行时内存、执行引擎、GC、监控与调优实战（对标尚硅谷 JVM 课程八篇） |
 | [Spring Framework](./03.Spring%20Framework/001.SpringFramework知识体系.md) | IoC/AOP/上下文/事务 |
 | [Spring Boot](./04.Spring%20Boot/001.SpringBoot知识体系.md) | 自动装配/Starter/Actuator/工程化 |
 
